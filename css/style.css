@@ -1,0 +1,389 @@
+body{
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    font-family: "Raleway", Sans-serif;
+}
+.header{
+    width: 100%;
+}
+.container {
+  max-width: 1182px!important;
+  width: 100%;
+}
+.header-title{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 20px;
+}
+.menu-toggle {
+  display: none;
+  font-size: 28px;
+  cursor: pointer;
+  color: #280071;
+}
+.close-btn {
+    display: none;
+    position: absolute;
+    top: 20px;
+    right: 30px;
+    font-size: 32px;
+    font-weight: bold;
+    color: #280071;
+    cursor: pointer;
+}
+.header-lien a{
+    display: inline-flex;
+    text-decoration: none;
+    color: rgb(121, 118, 118);
+    transition: transform .3s;
+    padding-right: 28px;
+    font-size: 17px;
+    font-weight: 400;
+}
+.header-lien a:hover{
+    color: #280071;
+    transform: scale(1.1);
+}
+.btn-contact{
+    width: 98px;
+    height: 35px;
+    padding: 4px 13px 7px 19px;
+    background: #280071;
+    color: white!important;
+    font-weight: 600;
+}
+.header-image{
+    position: relative;
+    height: 85vh;
+    width: 100%;
+    overflow: hidden;
+    margin: 35px auto;
+}
+.header-image video{
+    position: absolute;
+    min-width: 100%;
+    min-height: 100%;
+    z-index: -100;
+}
+.image-title{
+    font-family: "Raleway", Sans-serif;
+    font-weight: 600;
+    color: #280071DE;
+    font-size: 50px;
+    display: block;
+    line-height: 1;
+    text-align: center;
+    padding: 220px 0 150px;
+   
+    transition: .5s;
+    animation: titre 5s;
+}
+@keyframes titre{
+    0%{
+        font-size: 0rem;
+    }
+    100%{
+        font-size: 50px;
+    }
+}
+.baseline-produit {
+  margin-top: -50px!important;
+  transition: .5s;
+  animation: image 1s ease-in-out;
+}
+
+@keyframes image {
+  0% { transform: translateY(90px); }
+  100% { transform: translateY(0); }
+}
+
+.baseline-num {
+  background-image: linear-gradient(125deg, #280071ED 58%, #280071 100%);
+  height: 120px;
+  line-height: 3;
+}
+
+.baseline-num span {
+  font-size: 22px;
+  font-family: "Raleway", Sans-serif;
+  font-weight: 600;
+}
+
+
+.container-desc{
+    display: flex;
+    width: 100%;
+    gap: 80px;
+}
+.container-desc .container-desc-img{
+    width: 100%!important;
+    animation: durable 10s;
+}
+.container-desc-p {
+    font-size: 17px;
+    font-family: "Raleway", Sans-serif;
+    text-align: justify;
+    line-height: 1.7;
+}
+button{
+    background: #280071;
+    border: none;
+    margin-top: 10px;
+    transition: transform .3s;
+}
+button:hover{
+    transform: scale(1.1);
+}
+button a {
+    text-decoration: none;
+    color: white;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.section-img {
+  margin-top: 80px !important;
+}
+
+.section-mode h2 {
+  font-family: "Raleway", Sans-serif;
+}
+
+
+.atout-section {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    margin-top: 40px;
+    gap: 30px;
+}
+.atout-section .atout{
+    border-width: 0px 0px 10px 0;
+    border-style: solid;
+    border-color: #280071;
+    width: 25%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 10px;
+    background: #D7D0D0;
+}
+.atout img {
+    display: block;
+    margin: 0 auto;
+}
+
+.section-topbar{
+    display: flex;
+    gap: 50px;
+}
+
+.container .container-d {
+    background: url("../img/image/panneau solaire.jpg") center center / cover no-repeat;
+    height: 250px;
+    width: 73%;
+}
+
+
+/*Modification page contact */
+.secteur{
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+}
+.secteur .secteur-header{
+    height: 55px;
+    background-color: #280071;
+    border-radius: 5px;
+    width: 90%;
+}
+.secteur-header h2{
+    font-family: "Assistant", Sans-serif;
+    font-size: 35px;
+    padding-top: 4px;
+    font-weight: 700;
+}
+.section-contact {
+  margin-top: 60px;
+}
+
+form {
+  background: #f8f9fa;
+}
+
+form input, 
+form textarea {
+  font-size: 15px;
+}
+
+
+/* Page Secteur */
+.secteur-image{
+    display: flex;
+    justify-content: space-between;
+    font-family: "Assistant", Sans-serif;
+}
+
+/* Page etude */
+.etude{
+    display: flex;
+}
+.etude .etude-texte{
+    font-family: "Assistant", Sans-serif;
+    font-size: 17px;
+    text-align: justify;
+    line-height: 1.5;
+    transition: .5s;
+    animation: secteur2 2s;
+}
+@keyframes secteur2{
+    0%{
+        font-size: 0rem;
+    }
+    100%{
+        font-size: 15px;
+    }
+}
+.etude-image img{
+    width: 420px;
+    height: 350px;
+    margin-top: 18px;
+
+    transition: .5s;
+    animation: secteur 3s;
+}
+@keyframes secteur{
+    0%{
+        width: 0;
+        height: 0;
+    }
+    100%{
+        width: 420px;
+        height: 350px;
+    }
+}
+
+@media (max-width: 960px){
+    .header-lien {
+        display: none;
+        flex-direction: column;
+        background: white;
+        position: absolute;
+        top: 70px;
+        right: 20px;
+        padding: 15px;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        border-radius: 8px;
+        z-index: 1;
+    }
+
+    .header-lien.active {
+        margin-top: -56px;
+        margin-right: -18px;
+        display: inline-flex;
+        width: 100%;
+        height: 100%;
+        justify-content: start;
+        padding-left: 50px;
+        padding-top: 50px;
+        gap: 20px;
+    }
+
+    .header-lien.active .close-btn {
+        display: block;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+    
+    .container-desc{
+        display: grid;
+        margin-top: -60px!important;
+    }
+    .container-desc-img img{
+        width: 100%;
+        height: 400px;
+    }
+    .container-desc-p {
+        margin-top: -37px;
+    }
+    .section-topbar-img{
+        display: none;
+    }
+    .section-topbar .section-topbar-p{
+        padding-top: 0px!important;
+        line-height: 1.5!important;
+    }
+
+
+    .secteur-image{
+        display: grid;
+        justify-content: center;
+        margin-bottom: 30px;
+    }
+    .secteur-image .secteur-image-1 {
+        order: 2;
+    }
+    .secteur-image .secteur-image-2 {
+        order: 1;
+    }
+
+}
+@media (max-width: 790px) {
+  .atout-section {
+    display: flex;
+    flex-wrap: wrap; 
+    justify-content: center;
+    gap: 20px; 
+  }
+
+  .atout-section .atout {
+    width: 50%;      
+    max-width: 350px;
+  }
+  .section-topbar{
+    display: block;
+  }
+  .section-topbar-img-1 img{
+    width: 100%;
+    height: 310px;
+  }
+
+  .etude{
+        display: grid;
+    }
+    .etude-image {
+        display: flex;
+        justify-content: center;
+        margin-bottom: 20px;
+    }
+    .etude-image img{
+        margin-top: -20px!important;
+    }
+
+    .mt-2 .col-md-6 {
+        padding-left: 25px!important
+    }
+
+}
+
+@media (max-width: 500px) {
+  
+  .atout-section .atout {
+    width: 100%; 
+  }
+  .container .container-d {
+        width: 80%;
+    }
+
+    .secteur-img img{
+        width: 100%;
+    }
+}
+
